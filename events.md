@@ -14,8 +14,6 @@ You can also find information about upcoming events on our [Facebook group page]
 
 ## Upcoming events for 2026/27
 
-- Oct 25: Pancake breakfast
-- Nov 29: [Upstage](https://upstage.ch) play and dinner TBA
 - Dec 12: Christmas dinner, [Restaurant Ochsen](https://www.ochsen-muensingen.ch), Münsingen
 - January 31: Annual General Meeting, [The Museum of Contemporary Circumpolar Art](https://mcca.ch) @ 16h00
 
@@ -28,6 +26,8 @@ Occasionally the Embassy informs us of events.
 
 ### 2026
 
+- Nov 29: [Upstage](https://upstage.ch) play and dinner TBA
+- Oct 25: Pancake breakfast
 - Sep 6: BBQ in Münsingen
 - July 5: Canada Day picnic in Kirchberg
 - May 9: Aare walk

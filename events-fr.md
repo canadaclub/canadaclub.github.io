@@ -13,8 +13,6 @@ Vous pouvez également trouver des informations sur les événements à venir su
 
 ## Événements à venir en 2026/27
 
-- 25 Octobre : Petit-déjeuner aux crêpes
-- 29 Novembre : Pièce de théâtre [Upstage](https://upstage.ch) et dîner à déterminer
 - 12 décembre : Dîner de Noël, [Restaurant Ochsen](https://www.ochsen-muensingen.ch), Münsingen
 - 31 janvier : Assemblée générale annuelle, [Musée d'art contemporain circumpolaire](https://mcca.ch) à 16 h
 
@@ -27,6 +25,8 @@ Parfois, l'ambassade a des événements dont elle nous informe.
 
 ### 2026
 
+- 29 Novembre : Pièce de théâtre [Upstage](https://upstage.ch) et dîner à déterminer
+- 25 Octobre : Petit-déjeuner aux crêpes
 - 6 septembre : Barbecue à Münsingen
 - 5 juillet : Pique-nique de la fête du Canada à Kirchberg
 - 9 mai : Promenade le long de l'Aare
